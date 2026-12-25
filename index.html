@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Habitsu</title>
+    <style>
+        :root {
+            --primary: #1a73e8;
+            --text: #202124;
+            --text-secondary: #5f6368;
+            --bg: #ffffff;
+            --bg-secondary: #f8f9fa;
+            --border: #dadce0;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #8ab4f8;
+                --text: #e8eaed;
+                --text-secondary: #9aa0a6;
+                --bg: #202124;
+                --bg-secondary: #303134;
+                --border: #5f6368;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--bg);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+
+        .last-updated {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 32px;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            margin: 32px 0 16px;
+            color: var(--text);
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin: 20px 0 12px;
+            color: var(--text);
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+
+        ul,
+        ol {
+            margin: 0 0 16px 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.9em;
+            background: var(--bg-secondary);
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+
+        .highlight-box {
+            background: var(--bg-secondary);
+            border-left: 4px solid var(--primary);
+            padding: 16px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .contact-box {
+            background: var(--bg-secondary);
+            padding: 24px;
+            border-radius: 12px;
+            margin-top: 24px;
+        }
+
+        .contact-box p {
+            margin-bottom: 8px;
+        }
+
+        .contact-box strong {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.95rem;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            background: var(--bg-secondary);
+            text-decoration: none;
+        }
+
+        .nav-links a.active {
+            color: var(--primary);
+            background: var(--bg-secondary);
+            font-weight: 600;
+        }
+
+        .badge-trader {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-radius: 6px;
+            background: #e8f0fe;
+            color: #1a73e8;
+            margin-bottom: 12px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .badge-trader {
+                background: #1e3a5f;
+                color: #8ab4f8;
+            }
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+
+        th,
+        td {
+            text-align: left;
+            padding: 12px;
+            border: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        th {
+            background: var(--bg-secondary);
+            font-weight: 600;
+        }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./terms-of-service.html">Terms of Service</a>
+            <a href="./privacy-policy.html" class="active">Privacy Policy</a>
+        </nav>
+
+        <h1>Privacy Policy</h1>
+        <p class="last-updated">Last Updated: December 25, 2026</p>
+
+        <div class="highlight-box">
+            <p><strong>Habitsu</strong> (<code>com.github.habitsu</code>) is a local-first Android habit tracker that
+                respects your privacy. We do not operate proprietary backend servers that collect your habits, we show
+                no third-party ads, and we embed no behavioral analytics or crash-tracking SDKs. This policy explains
+                what data stays on your device, what data is processed when you opt into Google Drive backup or future
+                in-app subscriptions, and how you control or delete your data.</p>
+        </div>
+
+        <h2>1. Information We Collect and Process</h2>
+
+        <h3>1.1 Data Stored Locally on Your Device</h3>
+        <p>By default, Habitsu works 100% offline with no account required. All habits (Build and Quit habits across
+            Yes/No, Count, and Measurable modes), categories, completion and slip logs, intentional skips, global
+            vacation ranges, reflection notes, slip trigger tags, widget configurations, local "On This Phone"
+            snapshots (including 7-day pre-restore safety backups), and display/sound/language preferences are stored
+            exclusively in private Android application storage (Room SQLite database and Jetpack DataStore).</p>
+        <p>Automatic Android OS cloud backup and device-to-device transfer are explicitly disabled
+            (<code>android:allowBackup="false"</code> with <code>backup_rules.xml</code> and
+            <code>data_extraction_rules.xml</code>) so your habit database, preferences, and encrypted credential
+            caches are never uploaded without your explicit action.</p>
+
+        <h3>1.2 Optional Google Sign-In &amp; Personal Google Drive Backup</h3>
+        <p>If you choose to enable Google Drive Backup in <em>Settings &gt; Backup &amp; Restore</em>, Habitsu uses
+            Android Jetpack Credential Manager (with OS Account Chooser fallback) and Google Play Services Identity
+            (<code>AuthorizationClient</code>) to authenticate your chosen Google account and request the strictly
+            scoped <code>https://www.googleapis.com/auth/drive.file</code> permission:</p>
+        <ul>
+            <li><strong>Account Profile Data:</strong> Your Google account email address, display name, and profile
+                picture URL are displayed inside Backup settings to identify the connected account and prevent
+                cross-account backup overwrites.</li>
+            <li><strong>Google Drive Backup Content:</strong> When you tap <em>Back up now</em> or enable daily
+                automatic backup, Habitsu uploads gzipped backup files (<code>habitsu_backup_*.json.gz</code>) and a
+                per-device manifest (<code>habitsu_device_&lt;id&gt;.json</code>) containing your habits, logs,
+                categories, vacation periods, and non-sensitive display preferences directly into a visible
+                <strong>Habitsu</strong> folder in your <strong>own</strong> Google Drive, along with summary metadata
+                (habit count, completion count, category count, schema version, device model name, and a pseudonymous
+                local device ID).</li>
+            <li><strong>Strict Scope Isolation:</strong> Under Google's <code>drive.file</code> scope, Habitsu can only
+                access the files and folder that Habitsu itself created. Habitsu cannot view, read, modify, or delete
+                any other files in your Google Drive.</li>
+            <li><strong>Encrypted Local Token Storage:</strong> OAuth 2.0 access tokens cached locally for silent
+                background backups are encrypted at rest using AES-256-GCM keys stored in the Android Keystore.</li>
+            <li><strong>Google API Limited Use Compliance:</strong> Habitsu's use and transfer of information received
+                from Google APIs adheres to the
+                <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank"
+                    rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We
+                never sell, rent, or use Google Drive data for advertising or AI model training.</li>
+        </ul>
+
+        <h3>1.3 Local Exports, Share Posters &amp; User-Initiated Support Emails</h3>
+        <ul>
+            <li><strong>Local JSON Backup Import/Export:</strong> Uses Android's Storage Access Framework system picker
+                so Habitsu accesses only the specific file you select (capped at 15 MB on import).</li>
+            <li><strong>Share Habit Card &amp; Habit Wrapped PNG Exports:</strong> Rendered strictly on-device. Shared
+                images are placed in private app cache (automatically purged after 24 hours) and shared through a scoped
+                <code>FileProvider</code> URI; Gallery saves write to <code>Pictures/Habitsu</code> via Android
+                <code>MediaStore</code> without requesting broad media storage permissions.</li>
+            <li><strong>Send Feedback (Optional):</strong> Tapping <em>About &gt; Send Feedback</em> prepares an email
+                draft in your device's email app addressed to
+                <a href="mailto:sumitkahar073@gmail.com">sumitkahar073@gmail.com</a> containing non-PII technical
+                diagnostics (device manufacturer/model, Android OS version, Habitsu version, app locale, and a randomly
+                generated pseudonymous Support ID stored locally and excluded from backups). Nothing is sent unless you
+                manually review and send the email.</li>
+        </ul>
+
+        <h3>1.4 Third-Party Services Integrated</h3>
+        <p>Habitsu integrates only the platform services required for optional cloud backup and (when enabled in future
+            releases) in-app purchases:</p>
+        <table>
+            <tr>
+                <th>Service</th>
+                <th>Purpose</th>
+                <th>Data Processed</th>
+            </tr>
+            <tr>
+                <td><strong>Google Play Services (Credential Manager &amp; Identity)</strong></td>
+                <td>Optional Google Sign-In and OAuth 2.0 authorization for Drive backup</td>
+                <td>Google email address, display name, profile photo URL, scoped OAuth 2.0 access token (only if you opt in)</td>
+            </tr>
+            <tr>
+                <td><strong>Google Drive REST API (<code>drive.file</code>)</strong></td>
+                <td>Optional manual and daily automatic backup &amp; restore to your personal Google Drive</td>
+                <td>Gzipped habit backup JSON, device model name, pseudonymous local device ID, summary counts and timestamps</td>
+            </tr>
+            <tr>
+                <td><strong>Google Play Billing &amp; RevenueCat</strong> <em>(when Pro subscriptions are enabled)</em></td>
+                <td>Subscription and one-time purchase checkout, receipt validation, and cross-device entitlement restoration</td>
+                <td>Google Play purchase tokens/receipts, subscription status, and pseudonymous app user identifier</td>
+            </tr>
+        </table>
+
+        <h2>2. Permissions We Request</h2>
+        <p>Habitsu requests only the Android permissions required for its features, and explicitly removes the Android
+            Advertising ID permission:</p>
+        <ul>
+            <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>:</strong> Used for optional Google
+                Sign-In, Google Drive backup/restore, checking network/Wi-Fi availability before background sync, and
+                opening hosted legal pages. All network traffic is restricted to HTTPS/TLS via our Android Network
+                Security Config (<code>cleartextTrafficPermitted="false"</code>).</li>
+            <li><strong><code>POST_NOTIFICATIONS</code>:</strong> Optional runtime permission used strictly to deliver
+                your local habit reminders and Smart Daily Digest alerts. Includes a built-in privacy setting to redact
+                habit names from notifications and lock screens.</li>
+            <li><strong><code>SCHEDULE_EXACT_ALARM</code>:</strong> Optional permission used to deliver habit reminders
+                on the exact scheduled minute via Android <code>AlarmManager</code>. If not granted, Habitsu gracefully
+                falls back to inexact alarms.</li>
+            <li><strong><code>RECEIVE_BOOT_COMPLETED</code>:</strong> Used to reschedule your local habit reminders and
+                refresh home screen widgets after device restart, timezone/date changes, or app updates.</li>
+            <li><strong><code>VIBRATE</code>:</strong> Used for optional tactile haptics and reminder vibration.</li>
+            <li><strong><code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code> (Library-Merged):</strong> Included
+                transitively by AndroidX Credential Manager Play Services for OS-managed credential prompts; Habitsu
+                never accesses or stores biometric data.</li>
+            <li><strong><code>WAKE_LOCK</code> / <code>FOREGROUND_SERVICE</code> (Library-Merged):</strong> Included
+                transitively by AndroidX WorkManager to support reliable background daily Drive backup scheduling.</li>
+            <li><strong><code>com.google.android.gms.permission.AD_ID</code> (Explicitly Removed):</strong> Removed via
+                manifest <code>tools:node="remove"</code>. Habitsu displays no third-party ads and never accesses or
+                collects the Android Advertising ID.</li>
+        </ul>
+
+        <h2>3. Diagnostics, Analytics &amp; Advertising</h2>
+        <p>Habitsu embeds <strong>no</strong> advertising networks, <strong>no</strong> third-party analytics trackers
+            (such as Google Analytics or Firebase Analytics), and <strong>no</strong> automated crash-reporting SDKs.
+            All fonts (6 bundled typefaces) and sound effects are packaged locally inside the app and do not ping
+            external font or media servers. Release builds suppress stack traces and redact authentication tokens from
+            system logs.</p>
+
+        <h2>4. Subscriptions &amp; Purchases</h2>
+        <p>During initial launch (v1.0), all Habitsu features are available free of charge with no in-app purchase
+            processing active. When optional <strong>Habitsu PRO</strong> subscriptions (Monthly, Annual) or one-time
+            Lifetime purchases are introduced in future updates, all payments will be processed securely by
+            <strong>Google Play</strong> as merchant of record (with entitlement management via Google Play Billing and
+            RevenueCat). We never receive or store your credit card or banking details.</p>
+
+        <h2>5. Data Storage, Retention, and Deletion</h2>
+        <p><strong>Local Device Data:</strong> You can delete individual habits or categories inside Habitsu at any
+            time, or wipe all local app data via Android <em>Settings &gt; Apps &gt; Habitsu &gt; Storage &gt; Clear
+            Data</em> or by uninstalling the App.</p>
+        <p><strong>Google Account &amp; Cloud Data Deletion:</strong> Because Habitsu does not host user accounts on
+            developer servers and stores optional cloud backups exclusively inside your personal Google Drive, you have
+            immediate self-service deletion control:</p>
+        <ol>
+            <li><strong>Sign Out In-App:</strong> Open <em>Settings &gt; Backup &amp; Restore &gt; Sign Out</em> to
+                immediately invalidate local OAuth tokens, clear cached account credentials, and cancel automatic daily
+                backups.</li>
+            <li><strong>Delete Cloud Backups:</strong> Open Google Drive (web or app) and delete the
+                <strong>Habitsu</strong> folder (and empty Trash) to permanently erase all cloud backup files.</li>
+            <li><strong>Revoke App Access:</strong> Revoke Habitsu's Google account access anytime at
+                <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">Google Account
+                Third-Party Connections</a>.</li>
+            <li><strong>Email Deletion Request:</strong> To request deletion of any support emails or correspondence
+                sent to us, email <a href="mailto:sumitkahar073@gmail.com">sumitkahar073@gmail.com</a> from the email
+                address you used. Verified requests are processed promptly and within 30 days (subject to mandatory
+                statutory tax or financial recordkeeping obligations retained by Google Play for future purchases).</li>
+        </ol>
+
+        <h2>6. Data Security</h2>
+        <p>We apply defense-in-depth protections across the App: Android application sandboxing for local Room and
+            DataStore storage, Android Keystore AES-256-GCM encryption for cached OAuth tokens, strict HTTPS/TLS
+            enforcement via Network Security Configuration, explicit intent sanitization (<code>IntentSanitizer</code>)
+            on deep links, bounded file-size limits on backup imports and downloads, and scoped
+            <code>drive.file</code> access.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>Habitsu is not directed at children under 13 years of age (or the applicable digital age of consent in your
+            jurisdiction). We do not knowingly collect personal information from children. If you believe a child has
+            provided personal information via support email or Google Sign-In, contact
+            <a href="mailto:sumitkahar073@gmail.com">sumitkahar073@gmail.com</a> so we can assist with prompt removal.</p>
+
+        <h2>8. Third-Party Privacy Policies</h2>
+        <p>Optional platform and billing services operate under their own privacy policies:</p>
+        <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> (Google Play Services, Credential Manager, Google Drive, Google Play)</li>
+            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy Policy</a> <em>(applicable once paid Pro subscriptions are enabled)</em></li>
+        </ul>
+
+        <h2>9. Your Privacy Rights</h2>
+        <p>Depending on your location (including the EEA, United Kingdom, and California under CCPA/CPRA), you may have
+            the right to access, correct, export (built-in JSON Export), or delete your personal data, withdraw consent
+            for optional permissions or Google Drive access at any time, and lodge a complaint with your local data
+            protection supervisory authority (such as an EU Data Protection Authority or the UK ICO). We do not sell or
+            share your personal information for cross-context behavioral advertising.</p>
+
+        <div class="badge-trader">EU Digital Services Act (DSA) &amp; GDPR Compliance</div>
+        <h2>10. Legal Compliance, Data Controller &amp; Legal Bases</h2>
+        <p>This Privacy Policy aligns with the <strong>GDPR / UK GDPR</strong> (Regulation (EU) 2016/679), the
+            <strong>EU Digital Services Act (DSA)</strong> (Regulation (EU) 2022/2065), <strong>CCPA / CPRA</strong>,
+            and Google Play Developer Program Policies.</p>
+
+        <h3>10.1 Data Controller</h3>
+        <p>The Data Controller responsible for personal data processed in connection with Habitsu is
+            <strong>Sumit Kahar</strong>, acting as an individual commercial developer / <strong>Trader</strong>.</p>
+
+        <h3>10.2 Legal Bases for Processing (GDPR Article 6)</h3>
+        <ul>
+            <li><strong>Performance of a Contract (Art. 6(1)(b)):</strong> Providing requested user-initiated features
+                such as optional Google Drive backup/restore and fulfilling future paid Pro purchases and entitlements.</li>
+            <li><strong>Consent (Art. 6(1)(a)):</strong> Optional Android runtime permissions (notifications, exact
+                alarms) and optional Google Drive OAuth authorization, which you can withdraw at any time.</li>
+            <li><strong>Legitimate Interests (Art. 6(1)(f)):</strong> Responding to support emails you initiate using
+                the pseudonymous Support ID and maintaining app security and integrity.</li>
+            <li><strong>Compliance with Legal Obligations (Art. 6(1)(c)):</strong> Meeting consumer protection, EU DSA,
+                and statutory tax/accounting obligations.</li>
+        </ul>
+
+        <h3>10.3 International Transfers &amp; Retention</h3>
+        <p>When you opt into Google Drive backup or future Google Play/RevenueCat billing, those providers may process
+            data globally under approved transfer safeguards such as Standard Contractual Clauses (SCCs) or adequacy
+            frameworks. Backup files remain in your personal Google Drive solely until you delete them; local Support
+            IDs remain on-device until app data is cleared; support emails are retained only as long as needed to
+            resolve your inquiry or satisfy legal obligations.</p>
+
+        <h2>11. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy periodically (for example, when introducing paid Pro subscriptions) by
+            posting the revised version on this page with an updated "Last Updated" date.</p>
+
+        <h2>12. Contact Us &amp; Legal Notice (Data Controller)</h2>
+        <p>To ask questions, request data deletion assistance, or exercise statutory privacy rights, contact the Data
+            Controller:</p>
+
+        <div class="contact-box">
+            <p><strong>App Name:</strong> Habitsu</p>
+            <p><strong>Data Controller / Trader:</strong> Sumit Kahar (Individual Commercial Developer / Trader)</p>
+            <p><strong>Trader Status:</strong> Declared Trader under EU Digital Services Act (Regulation (EU) 2022/2065)</p>
+            <p><strong>Legal Address:</strong> 438, Kaana Paar, Ramnagar, Dhani Bazar, Pharenda, Maharajganj - 273161, India</p>
+            <p><strong>Telephone:</strong> <a href="tel:+919151382162">+91 9151382162</a></p>
+            <p><strong>Support Email:</strong> <a href="mailto:sumitkahar073@gmail.com">sumitkahar073@gmail.com</a></p>
+            <p><strong>Package Name:</strong> com.github.habitsu</p>
+            <p><strong>Terms of Service:</strong> <a href="./terms-of-service.html">View Terms of Service</a></p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Habitsu — Sumit Kahar. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
